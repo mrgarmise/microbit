@@ -1,0 +1,7 @@
+{
+  "objects": 146,
+  "print_mesh_instances_tested": 64,
+  "mesh_edge_issues": [],
+  "slide_zero_travel_mm": 16.0,
+  "scope": "Native Blender file on-disk reimport; original STL is the manufacturing geometry"
+}

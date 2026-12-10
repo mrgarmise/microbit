@@ -1,0 +1,222 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 225.85546875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 230.07797241210938,
+                "Bridge": 454.42620849609375,
+                "Custom": 34.34977340698242,
+                "Gap infill": 116.59830474853516,
+                "Inner wall": 937.816162109375,
+                "Internal solid infill": 753.3516235351563,
+                "Outer wall": 584.8419799804688,
+                "Overhang wall": 161.85964965820313,
+                "Sparse infill": 886.744384765625,
+                "Support": 817.1986083984375,
+                "Support interface": 103.84745788574219,
+                "Support transition": 80.16785430908203,
+                "Top surface": 256.75341796875,
+                "Travel": 640.6370849609375,
+                "Undefined": 625.4432373046875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFG02",
+                    "id": 1,
+                    "main_used_g": 42.096160888671875,
+                    "total_used_g": 51.591529846191406
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 6024.34912109375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 107.45551300048828,
+                        "height": 23.0,
+                        "width": 107.45562744140625,
+                        "x": 78.25989532470703,
+                        "y": 67.7574462890625,
+                        "z": 0.0
+                    },
+                    "id": 134,
+                    "name": "rotor_bearing_hub.stl",
+                    "triangle_count": 7032
+                },
+                {
+                    "bbox": {
+                        "depth": 24.728315353393555,
+                        "height": 14.0,
+                        "width": 24.99090576171875,
+                        "x": 144.9995880126953,
+                        "y": 46.76972198486328,
+                        "z": 0.0
+                    },
+                    "id": 123,
+                    "name": "gear_18t.stl",
+                    "triangle_count": 2424
+                },
+                {
+                    "bbox": {
+                        "depth": 101.81670379638672,
+                        "height": 4.0,
+                        "width": 101.81670379638672,
+                        "x": -4.899421691894531,
+                        "y": 72.57032775878906,
+                        "z": 0.0
+                    },
+                    "id": 145,
+                    "name": "cam_mast_clamp.stl",
+                    "triangle_count": 4554
+                },
+                {
+                    "bbox": {
+                        "depth": 75.6604232788086,
+                        "height": 5.0,
+                        "width": 75.6604232788086,
+                        "x": 49.118167877197266,
+                        "y": 20.521907806396484,
+                        "z": 0.0
+                    },
+                    "id": 167,
+                    "name": "stepper_plate.stl",
+                    "triangle_count": 2756
+                }
+            ],
+            "times": {
+                "conflict_check_time": 237,
+                "detect_overhangs_time": 68,
+                "export_gcode_time": 2966,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 623,
+                "infill_generate_time": 647,
+                "infill_time": 1459,
+                "ironing_time": 0,
+                "make_perimeters_time": 1834,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 812,
+                "region_split_time": 1,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 274,
+                "sliced_time": 7837,
+                "sliced_time_with_cache": 2966,
+                "support_detect_time": 823,
+                "support_interface_time": 1,
+                "support_normal_generate_time": 258,
+                "support_toolpath_time": 25,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 635,
+                "wall_time": 1559,
+                "wipe_tower_time": 10
+            },
+            "total_predication": 6043.474609375,
+            "triangle_count": 16766,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 251.96473693847656,
+                "Bridge": 298.820556640625,
+                "Custom": 34.81235122680664,
+                "Gap infill": 327.3672790527344,
+                "Inner wall": 1164.9798583984375,
+                "Internal solid infill": 626.4913330078125,
+                "Outer wall": 710.620849609375,
+                "Overhang wall": 2.5801727771759033,
+                "Sparse infill": 935.2974853515625,
+                "Top surface": 192.12403869628906,
+                "Travel": 619.904052734375,
+                "Undefined": 604.1613159179688
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFG02",
+                    "id": 1,
+                    "main_used_g": 38.270423889160156,
+                    "total_used_g": 38.270423889160156
+                }
+            ],
+            "id": 2,
+            "layer_filament_change": 0,
+            "main_predication": 5130.17626953125,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 131.6559600830078,
+                        "height": 8.0,
+                        "width": 131.65594482421875,
+                        "x": 262.51776123046875,
+                        "y": 44.01689147949219,
+                        "z": 0.0
+                    },
+                    "id": 112,
+                    "name": "gear_84t.stl",
+                    "triangle_count": 6324
+                },
+                {
+                    "bbox": {
+                        "depth": 57.99619674682617,
+                        "height": 10.0,
+                        "width": 57.98478698730469,
+                        "x": 229.92784118652344,
+                        "y": 16.429492950439453,
+                        "z": 0.0
+                    },
+                    "id": 156,
+                    "name": "mast_socket.stl",
+                    "triangle_count": 4846
+                }
+            ],
+            "times": {
+                "conflict_check_time": 141,
+                "detect_overhangs_time": 58,
+                "export_gcode_time": 1696,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 363,
+                "infill_generate_time": 382,
+                "infill_time": 1032,
+                "ironing_time": 0,
+                "make_perimeters_time": 2385,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 3,
+                "prepare_infill_time": 650,
+                "region_split_time": 1,
+                "skirt_brim_time": 1,
+                "slice_layers_time": 390,
+                "sliced_time": 6059,
+                "sliced_time_with_cache": 1697,
+                "support_detect_time": 567,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 368,
+                "wall_time": 1994,
+                "wipe_tower_time": 11
+            },
+            "total_predication": 5149.2158203125,
+            "triangle_count": 11170,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 20.0,
+    "times": {
+        "export_3mf_time": 644,
+        "export_slicedata_time": 0,
+        "export_time": 645,
+        "import_time": 104,
+        "load_slicedata_time": 0,
+        "prepare_time": 342
+    },
+    "wall_loops": 3
+}

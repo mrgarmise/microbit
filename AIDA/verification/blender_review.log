@@ -1,0 +1,6 @@
+00:01.022  blend            | Read blend: "/home/themintalex/Projects/PRINTING/AIDA/previews/AIDA_D01.blend"
+BlenderMCP addon registered
+{"objects": 146, "print_mesh_instances_tested": 64, "mesh_edge_issues": [], "slide_zero_travel_mm": 16.0, "scope": "Native Blender file on-disk reimport; original STL is the manufacturing geometry"}
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:32:04)
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

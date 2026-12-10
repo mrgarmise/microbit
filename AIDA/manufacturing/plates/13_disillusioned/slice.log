@@ -1,0 +1,5 @@
+[2026-12-09 16:18:13.337948] [0x00007d1738f39bc0] [error]   [Print.cpp:3131 get_filament_temp_type] parse /app/share/BambuStudio/info/filament_info.json got a nlohmann::detail::parse_error, reason = [json.exception.parse_error.101] parse error at line 1, column 1: syntax error while parsing value - unexpected end of input; expected '[', '{', or a literal
+[2026-12-09 16:18:14.012409] [0x00007d1737dfa6c0] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 11
+[2026-12-09 16:18:14.012649] [0x00007d1737dfa6c0] [error]   [FillFloatingConcentric.cpp:487 detect_floating_line] ZFiller: encounter idx from clip: 11
+[2026-12-09 16:18:15.565468] [0x00007d1738f39bc0] [error]   [BambuStudio.cpp:698 glfw_callback] error_code 65550, description: X11: Failed to open display :0
+[2026-12-09 16:18:15.565535] [0x00007d1738f39bc0] [error]   [BambuStudio.cpp:7092 operator()] glfwInit return error, code 65550

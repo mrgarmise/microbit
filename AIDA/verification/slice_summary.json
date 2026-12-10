@@ -1,0 +1,1099 @@
+{
+  "plate_count": 22,
+  "part_count": 64,
+  "total_seconds": 89780,
+  "total_hours": 24.939,
+  "total_material_g": 857.85,
+  "purge_g": 0.0,
+  "support_seconds": 5164,
+  "plates": [
+    {
+      "plate": "01_eyes/1",
+      "material": "PLA",
+      "part_count": 4,
+      "first_layer_object_bbox_mm": [
+        [
+          96.00151000000001,
+          96.00703000000001,
+          127.98882,
+          127.98871000000001
+        ],
+        [
+          96.00151000000001,
+          52.015440000000005,
+          127.98882,
+          83.99712000000001
+        ],
+        [
+          52.01127,
+          96.00511,
+          83.99730000000001,
+          127.98887
+        ],
+        [
+          52.01240000000001,
+          52.011050000000004,
+          83.99586000000001,
+          83.99841
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          52.225009003299554,
+          52.23040507651622,
+          0.2
+        ],
+        "max_mm": [
+          127.76789859863439,
+          127.7723697648768,
+          16.0
+        ],
+        "deposition_moves": 54462,
+        "arc_moves": 10909
+      },
+      "time_s": 1956,
+      "material_g": 19.41,
+      "support_s": 387,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "2a51c3431fb5464c26e008d06fba3e8d38d2703788eaef6f13be49d6db6f498e"
+    },
+    {
+      "plate": "02_eye_frame/1",
+      "material": "PETG",
+      "part_count": 5,
+      "first_layer_object_bbox_mm": [
+        [
+          77.82947,
+          145.74576000000002,
+          166.82947000000001,
+          159.74576000000002
+        ],
+        [
+          138.82947000000001,
+          115.74576,
+          166.82947000000001,
+          133.74576000000002
+        ],
+        [
+          98.82947000000001,
+          115.74576,
+          126.82947000000001,
+          133.74576000000002
+        ],
+        [
+          19.905790000000003,
+          19.983790000000003,
+          65.89778000000001,
+          65.97561
+        ],
+        [
+          126.24826000000002,
+          95.26688000000001,
+          129.20781000000002,
+          98.22626000000001
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          8.729,
+          8.813,
+          0.2
+        ],
+        "max_mm": [
+          170.301,
+          169.693,
+          46.0
+        ],
+        "deposition_moves": 80318,
+        "arc_moves": 9053
+      },
+      "time_s": 7759,
+      "material_g": 64.79,
+      "support_s": 1288,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "14594b8ef9bc4f401a3df881b1730f755cb06a755d60c537dedb956cd3b306e1"
+    },
+    {
+      "plate": "02_eye_frame/2",
+      "material": "PETG",
+      "part_count": 3,
+      "first_layer_object_bbox_mm": [
+        [
+          64.99999000000001,
+          95.99936000000001,
+          69.99999000000001,
+          115.99936000000001
+        ],
+        [
+          93.86292,
+          65.21547000000001,
+          114.99909000000001,
+          77.99871
+        ],
+        [
+          70.76099,
+          69.51957,
+          73.72038,
+          72.47914
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          63.098,
+          60.43,
+          0.2
+        ],
+        "max_mm": [
+          117.832,
+          119.323,
+          15.0
+        ],
+        "deposition_moves": 14553,
+        "arc_moves": 1803
+      },
+      "time_s": 1248,
+      "material_g": 8.7,
+      "support_s": 345,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "14594b8ef9bc4f401a3df881b1730f755cb06a755d60c537dedb956cd3b306e1"
+    },
+    {
+      "plate": "03_base/1",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          11.000000000000002,
+          11.000000000000002,
+          169.0,
+          169.0
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          11.21,
+          11.21,
+          0.2
+        ],
+        "max_mm": [
+          168.79,
+          168.79,
+          6.0
+        ],
+        "deposition_moves": 31896,
+        "arc_moves": 6311
+      },
+      "time_s": 5964,
+      "material_g": 80.59,
+      "support_s": 0,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "6138939bb3a24b8139f81ed481e2c549afcb727a87269443feddddb20a47aa63"
+    },
+    {
+      "plate": "04_base_fittings/1",
+      "material": "PETG",
+      "part_count": 8,
+      "first_layer_object_bbox_mm": [
+        [
+          128.38475,
+          91.99998000000001,
+          168.38475000000003,
+          169.99998000000002
+        ],
+        [
+          76.38477,
+          91.99998000000001,
+          116.38477,
+          169.99998000000002
+        ],
+        [
+          24.384790000000002,
+          91.99998000000001,
+          64.38479000000001,
+          169.99998000000002
+        ],
+        [
+          90.38474000000001,
+          40.0,
+          168.38474000000002,
+          80.0
+        ],
+        [
+          41.61522,
+          43.23044,
+          78.38478,
+          80.0
+        ],
+        [
+          11.615250000000001,
+          45.999990000000004,
+          29.615250000000003,
+          79.99999000000001
+        ],
+        [
+          11.615250000000001,
+          16.00001,
+          45.61525,
+          34.00001
+        ],
+        [
+          73.68979,
+          10.000020000000001,
+          107.68979,
+          28.000020000000003
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          11.825,
+          10.21,
+          0.2
+        ],
+        "max_mm": [
+          168.175,
+          169.79,
+          14.0
+        ],
+        "deposition_moves": 56362,
+        "arc_moves": 8219
+      },
+      "time_s": 5481,
+      "material_g": 55.85,
+      "support_s": 0,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "b5d29ce6c4b95907c0cd969ff5c1f978a6189b8cea0f8f6234beb15611f9d0ce"
+    },
+    {
+      "plate": "04b_floor_a/1",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          29.500000000000004,
+          29.500000000000004,
+          155.5,
+          155.5
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          21.889,
+          21.889,
+          0.2
+        ],
+        "max_mm": [
+          155.29,
+          155.29,
+          8.0
+        ],
+        "deposition_moves": 18279,
+        "arc_moves": 323
+      },
+      "time_s": 2374,
+      "material_g": 27.26,
+      "support_s": 51,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "cb1c18673a6b484424bef00b9c70db60fa6388603558759820a8464bbdb92c2b"
+    },
+    {
+      "plate": "04b_floor_a/2",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          29.499990000000004,
+          29.500000000000004,
+          155.49999000000003,
+          155.5
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          21.889,
+          21.889,
+          0.2
+        ],
+        "max_mm": [
+          155.29,
+          155.29,
+          8.0
+        ],
+        "deposition_moves": 18279,
+        "arc_moves": 323
+      },
+      "time_s": 2374,
+      "material_g": 27.26,
+      "support_s": 51,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "cb1c18673a6b484424bef00b9c70db60fa6388603558759820a8464bbdb92c2b"
+    },
+    {
+      "plate": "04c_floor_b/1",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          29.500000000000004,
+          29.500000000000004,
+          155.5,
+          155.5
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          21.889,
+          21.889,
+          0.2
+        ],
+        "max_mm": [
+          155.29,
+          155.29,
+          8.0
+        ],
+        "deposition_moves": 18279,
+        "arc_moves": 323
+      },
+      "time_s": 2374,
+      "material_g": 27.26,
+      "support_s": 51,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "43831b746a207c676cfedf3281b2ecfc194302d33fb47edce8a51f8ff7cfc099"
+    },
+    {
+      "plate": "04c_floor_b/2",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          29.499990000000004,
+          29.500000000000004,
+          155.49999000000003,
+          155.5
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          21.889,
+          21.889,
+          0.2
+        ],
+        "max_mm": [
+          155.29,
+          155.29,
+          8.0
+        ],
+        "deposition_moves": 18279,
+        "arc_moves": 323
+      },
+      "time_s": 2374,
+      "material_g": 27.26,
+      "support_s": 51,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "43831b746a207c676cfedf3281b2ecfc194302d33fb47edce8a51f8ff7cfc099"
+    },
+    {
+      "plate": "05_cam/1",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          5.0223,
+          5.011150000000001,
+          174.97773,
+          174.98885
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          5.232,
+          5.221,
+          0.2
+        ],
+        "max_mm": [
+          174.768,
+          174.779,
+          10.0
+        ],
+        "deposition_moves": 66918,
+        "arc_moves": 14349
+      },
+      "time_s": 7267,
+      "material_g": 95.37,
+      "support_s": 0,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "08651088132fac52e3aa2cd6f458c0d240b2b7b8da36dc6c21179111d18eb061"
+    },
+    {
+      "plate": "06_drive/1",
+      "material": "PETG",
+      "part_count": 4,
+      "first_layer_object_bbox_mm": [
+        [
+          101.99864000000001,
+          91.49383,
+          161.99077000000003,
+          151.47811000000002
+        ],
+        [
+          144.99959,
+          46.76972000000001,
+          169.99049000000002,
+          71.49804
+        ],
+        [
+          10.01012,
+          87.4893,
+          81.99831,
+          159.47749000000002
+        ],
+        [
+          49.118170000000006,
+          20.521910000000002,
+          124.77860000000001,
+          96.18234000000001
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          10.22,
+          20.819,
+          0.2
+        ],
+        "max_mm": [
+          174.212,
+          163.706,
+          23.0
+        ],
+        "deposition_moves": 154967,
+        "arc_moves": 21126
+      },
+      "time_s": 6043,
+      "material_g": 51.59,
+      "support_s": 1001,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "b6d90640e8cf43d220ba6ae6bd219e7efba04bcbf948a6fe4a73ffc11c6aa15d"
+    },
+    {
+      "plate": "06_drive/2",
+      "material": "PETG",
+      "part_count": 2,
+      "first_layer_object_bbox_mm": [
+        [
+          58.61928,
+          56.118430000000004,
+          166.07217,
+          163.57132000000001
+        ],
+        [
+          13.927840000000002,
+          16.430410000000002,
+          71.91263000000001,
+          74.42192
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          14.138,
+          16.64,
+          0.2
+        ],
+        "max_mm": [
+          165.857,
+          163.356,
+          10.0
+        ],
+        "deposition_moves": 109418,
+        "arc_moves": 38328
+      },
+      "time_s": 5149,
+      "material_g": 38.27,
+      "support_s": 0,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "b6d90640e8cf43d220ba6ae6bd219e7efba04bcbf948a6fe4a73ffc11c6aa15d"
+    },
+    {
+      "plate": "07_carrier_a/1",
+      "material": "PETG",
+      "part_count": 5,
+      "first_layer_object_bbox_mm": [
+        [
+          124.85830000000001,
+          71.97716000000001,
+          159.8583,
+          171.00001
+        ],
+        [
+          79.14171,
+          71.97716000000001,
+          114.14171,
+          171.00001
+        ],
+        [
+          20.141710000000003,
+          90.50001,
+          67.14171,
+          170.50001
+        ],
+        [
+          79.3583,
+          12.977150000000002,
+          159.3583,
+          59.97715
+        ],
+        [
+          22.85829,
+          8.99999,
+          66.85829000000001,
+          47.999990000000004
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          20.352,
+          9.21,
+          0.2
+        ],
+        "max_mm": [
+          159.648,
+          170.79,
+          30.0
+        ],
+        "deposition_moves": 117535,
+        "arc_moves": 17301
+      },
+      "time_s": 9000,
+      "material_g": 79.51,
+      "support_s": 209,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "ef4e27c3aa9118b6a055e34fc46ce6dc08102e5b742ac4b1706658ea41004152"
+    },
+    {
+      "plate": "07_carrier_a/2",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          67.99999000000001,
+          60.25000000000001,
+          111.99999000000001,
+          99.25000000000001
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          68.21,
+          60.46,
+          0.2
+        ],
+        "max_mm": [
+          111.79,
+          123.586,
+          14.6
+        ],
+        "deposition_moves": 14346,
+        "arc_moves": 1018
+      },
+      "time_s": 1575,
+      "material_g": 15.1,
+      "support_s": 180,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "ef4e27c3aa9118b6a055e34fc46ce6dc08102e5b742ac4b1706658ea41004152"
+    },
+    {
+      "plate": "08_carrier_b/1",
+      "material": "PETG",
+      "part_count": 5,
+      "first_layer_object_bbox_mm": [
+        [
+          124.85830000000001,
+          71.97716000000001,
+          159.8583,
+          171.00001
+        ],
+        [
+          79.14171,
+          71.97716000000001,
+          114.14171,
+          171.00001
+        ],
+        [
+          20.141710000000003,
+          90.50001,
+          67.14171,
+          170.50001
+        ],
+        [
+          79.3583,
+          12.977150000000002,
+          159.3583,
+          59.97715
+        ],
+        [
+          22.85829,
+          8.99999,
+          66.85829000000001,
+          47.999990000000004
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          20.352,
+          9.21,
+          0.2
+        ],
+        "max_mm": [
+          159.648,
+          170.79,
+          30.0
+        ],
+        "deposition_moves": 117520,
+        "arc_moves": 17299
+      },
+      "time_s": 8995,
+      "material_g": 79.5,
+      "support_s": 209,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "4033990128e4298f22cbb13326a5243171d39f4eb6d0453b0a6b30683494c860"
+    },
+    {
+      "plate": "08_carrier_b/2",
+      "material": "PETG",
+      "part_count": 1,
+      "first_layer_object_bbox_mm": [
+        [
+          67.99999000000001,
+          60.25000000000001,
+          111.99999000000001,
+          99.25000000000001
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          68.21,
+          60.46,
+          0.2
+        ],
+        "max_mm": [
+          111.79,
+          123.586,
+          14.6
+        ],
+        "deposition_moves": 14342,
+        "arc_moves": 1018
+      },
+      "time_s": 1573,
+      "material_g": 15.1,
+      "support_s": 180,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "4033990128e4298f22cbb13326a5243171d39f4eb6d0453b0a6b30683494c860"
+    },
+    {
+      "plate": "09_wiring/1",
+      "material": "PETG",
+      "part_count": 4,
+      "first_layer_object_bbox_mm": [
+        [
+          94.50001,
+          127.0802,
+          152.50001,
+          151.08020000000002
+        ],
+        [
+          124.50001,
+          84.0802,
+          154.50001,
+          110.0802
+        ],
+        [
+          24.000010000000003,
+          80.0802,
+          79.00001,
+          151.08020000000002
+        ],
+        [
+          71.6802,
+          28.919800000000002,
+          130.37006000000002,
+          87.60966
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          24.21,
+          29.217,
+          0.2
+        ],
+        "max_mm": [
+          159.964,
+          150.891,
+          43.0
+        ],
+        "deposition_moves": 57174,
+        "arc_moves": 3057
+      },
+      "time_s": 4605,
+      "material_g": 32.88,
+      "support_s": 209,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "527719219dcd482260feddab9a95d7dc00bcc09d7b551038ee4d1d747ae0bc34"
+    },
+    {
+      "plate": "10_covers/1",
+      "material": "PETG",
+      "part_count": 7,
+      "first_layer_object_bbox_mm": [
+        [
+          61.635560000000005,
+          136.49998000000002,
+          120.63556000000001,
+          148.49998000000002
+        ],
+        [
+          90.49026,
+          115.49999000000001,
+          99.49026,
+          124.49999000000001
+        ],
+        [
+          111.49024000000001,
+          115.49997,
+          120.49024000000001,
+          124.49997
+        ],
+        [
+          59.364450000000005,
+          87.22887,
+          91.18425,
+          119.04867000000002
+        ],
+        [
+          105.63556000000001,
+          73.49999000000001,
+          120.63556000000001,
+          103.49999000000001
+        ],
+        [
+          105.63556000000001,
+          31.500010000000003,
+          120.63556000000001,
+          61.50001
+        ],
+        [
+          63.635580000000004,
+          60.22889000000001,
+          93.63558,
+          75.22889
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          59.661,
+          31.71,
+          0.2
+        ],
+        "max_mm": [
+          120.426,
+          148.29,
+          37.0
+        ],
+        "deposition_moves": 57958,
+        "arc_moves": 5030
+      },
+      "time_s": 3645,
+      "material_g": 27.02,
+      "support_s": 0,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "3f5ea84ac05b9b1676e8d17f3f43f5386d30a05cfbf308418b0f357e20bc9b5e"
+    },
+    {
+      "plate": "11_factory/1",
+      "material": "PLA",
+      "part_count": 3,
+      "first_layer_object_bbox_mm": [
+        [
+          70.28701000000001,
+          71.28671,
+          160.28701,
+          160.28670000000002
+        ],
+        [
+          48.052690000000005,
+          48.053000000000004,
+          74.21564000000001,
+          74.21595
+        ],
+        [
+          49.19597,
+          141.16705000000002,
+          53.22648,
+          145.19757
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          16.296,
+          16.296,
+          0.2
+        ],
+        "max_mm": [
+          160.077,
+          160.077,
+          12.0
+        ],
+        "deposition_moves": 41126,
+        "arc_moves": 5376
+      },
+      "time_s": 3423,
+      "material_g": 28.68,
+      "support_s": 562,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "efb641eb634a4117597907ec5ddccb57ca573e02069febbab0033f7da8b83df2"
+    },
+    {
+      "plate": "12_overworked/1",
+      "material": "PLA",
+      "part_count": 2,
+      "first_layer_object_bbox_mm": [
+        [
+          45.00000000000001,
+          64.50001,
+          135.0,
+          153.5
+        ],
+        [
+          84.00001,
+          37.64999,
+          100.00001,
+          41.349990000000005
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          45.21,
+          23.176,
+          0.2
+        ],
+        "max_mm": [
+          134.79,
+          153.29,
+          11.0
+        ],
+        "deposition_moves": 29719,
+        "arc_moves": 4679
+      },
+      "time_s": 2202,
+      "material_g": 19.04,
+      "support_s": 129,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "db0714b3d28d0339c1cc0cd5ee8c0d476ef7cf0541d260f8c18d6aa83a88fbf0"
+    },
+    {
+      "plate": "13_disillusioned/1",
+      "material": "PLA",
+      "part_count": 2,
+      "first_layer_object_bbox_mm": [
+        [
+          45.00000000000001,
+          64.50001,
+          135.0,
+          153.5
+        ],
+        [
+          84.00001,
+          37.64999,
+          100.00001,
+          41.349990000000005
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          45.21,
+          23.176,
+          0.2
+        ],
+        "max_mm": [
+          134.79,
+          153.29,
+          11.0
+        ],
+        "deposition_moves": 31001,
+        "arc_moves": 4215
+      },
+      "time_s": 2229,
+      "material_g": 18.87,
+      "support_s": 131,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "56330f0f2bcbdff448f5928f98be9b5c0f2f0ea81fc44d4758950efd5c24bce4"
+    },
+    {
+      "plate": "14_expired/1",
+      "material": "PLA",
+      "part_count": 2,
+      "first_layer_object_bbox_mm": [
+        [
+          45.00000000000001,
+          64.50001,
+          135.0,
+          153.5
+        ],
+        [
+          91.00001,
+          37.64999,
+          100.00001,
+          41.349990000000005
+        ]
+      ],
+      "gcode_deposition_extents": {
+        "min_mm": [
+          45.21,
+          23.176,
+          0.2
+        ],
+        "max_mm": [
+          134.79,
+          153.29,
+          11.0
+        ],
+        "deposition_moves": 29588,
+        "arc_moves": 4422
+      },
+      "time_s": 2167,
+      "material_g": 18.57,
+      "support_s": 130,
+      "filament_changes": 0,
+      "slicer_purge_g": 0.0,
+      "warning": "",
+      "nozzle_diameter": [
+        "0.4"
+      ],
+      "machine": "Bambu Lab A1 mini 0.4 nozzle",
+      "project_sha256": "210f2a4b560b16c36c4da00c97aee2ad22ed2b471a26e5d1c24527852776bf0c"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "job": "05_cam",
+    "plate": 1,
+    "layer_z_mm": 2.8,
+    "deposition_move_count_by_feature": {
+      "Inner wall": 262,
+      "Outer wall": 131,
+      "Sparse infill": 289,
+      "Internal solid infill": 1631
+    }
+  },
+  {
+    "job": "05_cam",
+    "plate": 1,
+    "layer_z_mm": 5.2,
+    "deposition_move_count_by_feature": {
+      "Inner wall": 336,
+      "Outer wall": 165,
+      "Sparse infill": 572
+    }
+  },
+  {
+    "job": "06_drive",
+    "plate": 2,
+    "layer_z_mm": 2.0,
+    "deposition_move_count_by_feature": {
+      "Inner wall": 1088,
+      "Outer wall": 588,
+      "Gap infill": 173,
+      "Sparse infill": 464,
+      "Floating vertical shell": 54
+    }
+  },
+  {
+    "job": "14_expired",
+    "plate": 1,
+    "layer_z_mm": 3.8,
+    "deposition_move_count_by_feature": {
+      "Outer wall": 83,
+      "Inner wall": 132,
+      "Gap infill": 43,
+      "Internal solid infill": 822,
+      "Sparse infill": 125,
+      "Support interface": 83
+    }
+  }
+]

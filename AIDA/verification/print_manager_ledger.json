@@ -1,0 +1,387 @@
+{
+  "product_id": "AIDA",
+  "revision": "D01",
+  "manifest_sha256": "5e410fc81886bd4e599834663acbff7061220135c1289fa36c0d2e74a0ad323a",
+  "mandatory_by_component": {
+    "base_deck": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "breakout_tray": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "cam_mast_clamp": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "closed_track_cam": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "code_flag_0": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "code_flag_1": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "code_flag_2": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "code_flag_3": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "drive_service_guard": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "driver_wire_tray": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "dual_rod_bridge": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "fixed_core_bridge": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "foot_joint_strap": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "gear_18t": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "gear_84t": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "globe_half": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "globe_horn_adapter": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "index_sensor_stand": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mask_1": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mask_2": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mask_3": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mask_4": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mast_socket": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "motor_spacer": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "mouth_board_saddle": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "nameplate_blank": {
+      "geometry_locked": true,
+      "material": "PLA",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "pitch_cradle": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "pitch_crank": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "pitch_pivot_stand": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "pitch_servo_tab": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "radial_carriage": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "rear_vessel_foot": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "rim_clip": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "rotor_bearing_hub": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "rotor_spoke": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "stepper_plate": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "vented_floor_sector": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    },
+    "vessel_foot": {
+      "geometry_locked": true,
+      "material": "PETG",
+      "allowed_orientations": [
+        "original"
+      ],
+      "layer_height": 0.2,
+      "supports_allowed": true,
+      "batching_allowed": true
+    }
+  }
+}

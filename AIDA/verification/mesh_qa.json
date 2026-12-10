@@ -1,0 +1,610 @@
+{
+  "base_deck": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 7868,
+    "dimensions_mm": [
+      158.0,
+      158.0,
+      6.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  },
+  "vessel_foot": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 1988,
+    "dimensions_mm": [
+      40.0,
+      78.0,
+      14.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  },
+  "rim_clip": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 36,
+    "dimensions_mm": [
+      30.0,
+      15.0,
+      18.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.0,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mast_socket": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 4846,
+    "dimensions_mm": [
+      57.985,
+      57.996,
+      10.0
+    ],
+    "size_delta_mm": 0.015209397998049212,
+    "positive_volume": true,
+    "volume_delta_pct": 0.073,
+    "provisional_usable_174mm_footprint": true
+  },
+  "stepper_plate": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2756,
+    "dimensions_mm": [
+      54.0,
+      53.0,
+      5.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.014,
+    "provisional_usable_174mm_footprint": true
+  },
+  "motor_spacer": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 404,
+    "dimensions_mm": [
+      9.0,
+      9.0,
+      37.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.009,
+    "provisional_usable_174mm_footprint": true
+  },
+  "drive_service_guard": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 824,
+    "dimensions_mm": [
+      59.0,
+      12.0,
+      36.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  },
+  "nameplate_blank": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 34296,
+    "dimensions_mm": [
+      118.0,
+      18.0,
+      12.0
+    ],
+    "size_delta_mm": 2.0000000233721948e-07,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "gear_84t": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 6324,
+    "dimensions_mm": [
+      107.497,
+      107.497,
+      8.0
+    ],
+    "size_delta_mm": 3.0371549257779407e-06,
+    "positive_volume": true,
+    "volume_delta_pct": 0.036,
+    "provisional_usable_174mm_footprint": true
+  },
+  "gear_18t": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2424,
+    "dimensions_mm": [
+      24.991,
+      24.728,
+      14.0
+    ],
+    "size_delta_mm": 7.802411445823054e-07,
+    "positive_volume": true,
+    "volume_delta_pct": 0.017,
+    "provisional_usable_174mm_footprint": true
+  },
+  "rotor_bearing_hub": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 7032,
+    "dimensions_mm": [
+      75.98,
+      75.99,
+      23.0
+    ],
+    "size_delta_mm": 0.019927978515625,
+    "positive_volume": true,
+    "volume_delta_pct": 0.07,
+    "provisional_usable_174mm_footprint": true
+  },
+  "rotor_spoke": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 3260,
+    "dimensions_mm": [
+      35.0,
+      99.023,
+      30.0
+    ],
+    "size_delta_mm": 3.460350953332636e-06,
+    "positive_volume": true,
+    "volume_delta_pct": 0.01,
+    "provisional_usable_174mm_footprint": true
+  },
+  "dual_rod_bridge": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 4648,
+    "dimensions_mm": [
+      47.0,
+      81.0,
+      15.0
+    ],
+    "size_delta_mm": 2.0000000233721948e-07,
+    "positive_volume": true,
+    "volume_delta_pct": 0.003,
+    "provisional_usable_174mm_footprint": true
+  },
+  "radial_carriage": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 1996,
+    "dimensions_mm": [
+      44.0,
+      59.5,
+      14.5
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.009,
+    "provisional_usable_174mm_footprint": true
+  },
+  "closed_track_cam": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 8104,
+    "dimensions_mm": [
+      169.955,
+      169.978,
+      10.0
+    ],
+    "size_delta_mm": 0.04457855224609375,
+    "positive_volume": true,
+    "volume_delta_pct": 0.084,
+    "provisional_usable_174mm_footprint": true
+  },
+  "cam_mast_clamp": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 4554,
+    "dimensions_mm": [
+      72.0,
+      71.991,
+      4.0
+    ],
+    "size_delta_mm": 0.009437761035158587,
+    "positive_volume": true,
+    "volume_delta_pct": 0.072,
+    "provisional_usable_174mm_footprint": true
+  },
+  "code_flag_0": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 812,
+    "dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "code_flag_1": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 828,
+    "dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "code_flag_2": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 844,
+    "dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "code_flag_3": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 828,
+    "dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "index_sensor_stand": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 3980,
+    "dimensions_mm": [
+      26.0,
+      32.0,
+      43.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mask_1": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2628,
+    "dimensions_mm": [
+      90.0,
+      89.0,
+      11.0
+    ],
+    "size_delta_mm": 3.197442310920451e-14,
+    "positive_volume": true,
+    "volume_delta_pct": 0.034,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mask_2": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 3128,
+    "dimensions_mm": [
+      90.0,
+      89.0,
+      11.0
+    ],
+    "size_delta_mm": 3.197442310920451e-14,
+    "positive_volume": true,
+    "volume_delta_pct": 0.033,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mask_3": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2718,
+    "dimensions_mm": [
+      90.0,
+      89.0,
+      11.0
+    ],
+    "size_delta_mm": 3.197442310920451e-14,
+    "positive_volume": true,
+    "volume_delta_pct": 0.035,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mask_4": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 3102,
+    "dimensions_mm": [
+      90.0,
+      89.0,
+      11.0
+    ],
+    "size_delta_mm": 3.197442310920451e-14,
+    "positive_volume": true,
+    "volume_delta_pct": 0.034,
+    "provisional_usable_174mm_footprint": true
+  },
+  "fixed_core_bridge": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 4420,
+    "dimensions_mm": [
+      118.0,
+      102.0,
+      10.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.004,
+    "provisional_usable_174mm_footprint": true
+  },
+  "pitch_pivot_stand": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 1464,
+    "dimensions_mm": [
+      18.0,
+      28.0,
+      44.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  },
+  "pitch_servo_tab": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 588,
+    "dimensions_mm": [
+      50.0,
+      26.0,
+      15.0
+    ],
+    "size_delta_mm": 3.410605131648481e-13,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  },
+  "pitch_crank": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2336,
+    "dimensions_mm": [
+      21.398,
+      11.599,
+      4.0
+    ],
+    "size_delta_mm": 0.002416992187498579,
+    "positive_volume": true,
+    "volume_delta_pct": 0.054,
+    "provisional_usable_174mm_footprint": true
+  },
+  "pitch_cradle": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 4612,
+    "dimensions_mm": [
+      89.0,
+      21.0,
+      46.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "globe_half": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 5246,
+    "dimensions_mm": [
+      31.992,
+      31.996,
+      15.923
+    ],
+    "size_delta_mm": 0.008390426635742188,
+    "positive_volume": true,
+    "volume_delta_pct": 0.249,
+    "provisional_usable_174mm_footprint": true
+  },
+  "globe_horn_adapter": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 1570,
+    "dimensions_mm": [
+      14.0,
+      17.499,
+      6.0
+    ],
+    "size_delta_mm": 0.0009174346923828125,
+    "positive_volume": true,
+    "volume_delta_pct": 0.056,
+    "provisional_usable_174mm_footprint": true
+  },
+  "mouth_board_saddle": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2104,
+    "dimensions_mm": [
+      65.0,
+      29.0,
+      40.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "breakout_tray": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 760,
+    "dimensions_mm": [
+      71.0,
+      55.0,
+      3.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.0,
+    "provisional_usable_174mm_footprint": true
+  },
+  "driver_wire_tray": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 3212,
+    "dimensions_mm": [
+      38.0,
+      45.0,
+      7.0
+    ],
+    "size_delta_mm": 3.000000017294724e-07,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "foot_joint_strap": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 796,
+    "dimensions_mm": [
+      18.0,
+      34.0,
+      3.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.002,
+    "provisional_usable_174mm_footprint": true
+  },
+  "vented_floor_sector": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 628,
+    "dimensions_mm": [
+      131.0,
+      131.0,
+      8.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.104,
+    "provisional_usable_174mm_footprint": true
+  },
+  "rear_vessel_foot": {
+    "watertight": true,
+    "winding_consistent": true,
+    "connected": true,
+    "degenerate_faces": 0,
+    "triangles": 2780,
+    "dimensions_mm": [
+      40.0,
+      78.0,
+      14.0
+    ],
+    "size_delta_mm": 0.0,
+    "positive_volume": true,
+    "volume_delta_pct": 0.001,
+    "provisional_usable_174mm_footprint": true
+  }
+}
