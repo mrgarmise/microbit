@@ -1,0 +1,823 @@
+{
+  "reports": [
+    {
+      "contract_version": "2.1",
+      "package": "/home/themintalex/Projects/PRINTING/AIDA/manufacturing/packages/AIDA-D01",
+      "status": "review_needed",
+      "dispatch_authorized": false,
+      "production_routed": false,
+      "components": [
+        {
+          "component_id": "base_deck",
+          "file": "models/base_deck.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "4925f031d3ad8a48cccc6369e43a74d5dbe44562801b2b96850baa8d42cdb12b",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "breakout_tray",
+          "file": "models/breakout_tray.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "9e03ab2bd8b3521746cd2aef0f887a5eb540f801560148e9b2c9fa833f1465c1",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "cam_mast_clamp",
+          "file": "models/cam_mast_clamp.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "ca7d822f9063ac6e76a2c1c53fccbc03150520dc79477e66071e6b1d40a3986f",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "closed_track_cam",
+          "file": "models/closed_track_cam.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "750bca1c91e7d8726488dab8d615746c01a8538b8a00c4e23e7cd3b8a6cb6b87",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "code_flag_0",
+          "file": "models/code_flag_0.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "7315e3cd04439a7c2f6a0236ef6a7328b12ccfc505141705d785f78ca240c463",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "code_flag_1",
+          "file": "models/code_flag_1.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "24c3a49503848331de741b4ee0455049c923b9b5d1394f9c89902cb5c59adf38",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "code_flag_2",
+          "file": "models/code_flag_2.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "83e1d71d8e683376c59cfa9d2d396cd0f73dc418a755f7da558d1c5c4cdd1c48",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "code_flag_3",
+          "file": "models/code_flag_3.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "707d6da146922fff9f3656381bdfaf82bb290d50625bffcbc41bca9532fbf2c9",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "drive_service_guard",
+          "file": "models/drive_service_guard.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "5572c7023a4b59295f38340776ca314e812fead203631fc7989362107f7e3949",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "driver_wire_tray",
+          "file": "models/driver_wire_tray.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "8db3a7d7dc063a00034458e23fff74268a91ce52cb96ef979cea9af745d57eee",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "dual_rod_bridge",
+          "file": "models/dual_rod_bridge.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "c22300771511e177e88ebb4ba7bafde1f697a66892a781c904fbe617b1b6643c",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "fixed_core_bridge",
+          "file": "models/fixed_core_bridge.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "840a08347df3284100535a1cb8261719341902b23b0bfac201cc39104eee0de7",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "foot_joint_strap",
+          "file": "models/foot_joint_strap.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "ff4eb21d63fbcb50e808eefa191ba89565277571da19c3bd20292b0381444935",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "gear_18t",
+          "file": "models/gear_18t.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "42084468cb1d89479a73c0f8cab34917a0c5333c2e50f32ee16dd7ffb3c20573",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "gear_84t",
+          "file": "models/gear_84t.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "ee06bf1012024e7f6e70ab3f53eacc233846e5fb2333c4d3ea162ee7e2bc7086",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "globe_half",
+          "file": "models/globe_half.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "a818595d1af1203fa5f2791c58d8ae49de8faa653dcc4296439496bce7bd2c6d",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "globe_horn_adapter",
+          "file": "models/globe_horn_adapter.stl",
+          "format": "stl",
+          "quantity": 2,
+          "sha256": "aa80728070cf21cea9667dac2a8b8511deb2af24d3d1aba4ab5a99945aeb91fd",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "index_sensor_stand",
+          "file": "models/index_sensor_stand.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "3a3ce38528db194b8a8f9248be024d033b539cc58f541b9e477dc4e581244e16",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mask_1",
+          "file": "models/mask_1.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "265dc25ec4f5777261925f16da1806f3662a259629efc6a098366c72b08697df",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mask_2",
+          "file": "models/mask_2.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "b8a6110f700261a380db46f7480b66929d8a87d2f7e1d91f445c9bfcfb644293",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mask_3",
+          "file": "models/mask_3.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "0afe250b010d32591479dc4d89e17d8f622027a30f2b8f69a126475e7f081675",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mask_4",
+          "file": "models/mask_4.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "e30ade8709cf673ba09d0b4fc8b43800480ad079f4ceee07ea6d305e8d15ad0b",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mast_socket",
+          "file": "models/mast_socket.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "4bd2a30c75398471aea836cbe355ce8e3f50855f1d7a2fca96fcc246fb64bb73",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "motor_spacer",
+          "file": "models/motor_spacer.stl",
+          "format": "stl",
+          "quantity": 2,
+          "sha256": "2b5f9f6c6be3ed46669187757850cb025bd58a550a8d06d98f9c4c1693ed5b34",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "mouth_board_saddle",
+          "file": "models/mouth_board_saddle.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "07e0bbdcd800c129e63eec359f31760f6619b918cbfbaf6a4297a0c0871bf2e8",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "nameplate_blank",
+          "file": "models/nameplate_blank.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "b16d61b8214f17da521daa1a114cd6380523f345eac95c96714a2e1e54843d80",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PLA",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "pitch_cradle",
+          "file": "models/pitch_cradle.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "80b28da30892f251c57b39ff6e339d8fd7271ca7872b51103bd19071ead9adb7",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "pitch_crank",
+          "file": "models/pitch_crank.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "328ee87973a7e7a2488d5d5f8df0541780c05813bcc9732c16e4bc811a5f1bb1",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "pitch_pivot_stand",
+          "file": "models/pitch_pivot_stand.stl",
+          "format": "stl",
+          "quantity": 2,
+          "sha256": "29a0409075ab66f2c60abf80bdb902984204bd75c0687d53a5963028c71c7d14",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "pitch_servo_tab",
+          "file": "models/pitch_servo_tab.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "86c3557beee05ebc945bd639707c243945c90b3a2133f0fac363ad648de546f9",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "radial_carriage",
+          "file": "models/radial_carriage.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "a1fad284f7b3f2011ec17e0127301b23011789ed9052099145dc71254984f364",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "rear_vessel_foot",
+          "file": "models/rear_vessel_foot.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "7b9650b0c157b008983ea701976f068c29611eaa12014ee23c66e33ff9f3a11a",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "rim_clip",
+          "file": "models/rim_clip.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "56c737dcb6f13f3207eb717a240cd903a0522087b81d45e1186821defe9c34b3",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "rotor_bearing_hub",
+          "file": "models/rotor_bearing_hub.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "b667850cadbedf35bfde84e6da5c43d04d51b1c41727d0ad6781185e09614f01",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "rotor_spoke",
+          "file": "models/rotor_spoke.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "443cda0ab81e465bf056ed78151677520b15f79c7964f0410c253f75651c7adc",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "stepper_plate",
+          "file": "models/stepper_plate.stl",
+          "format": "stl",
+          "quantity": 1,
+          "sha256": "867ffed5d587dfb819d1f4f59f922c7fe0f0db1ee6acf3aceb2912e3c6752ff5",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "vented_floor_sector",
+          "file": "models/vented_floor_sector.stl",
+          "format": "stl",
+          "quantity": 4,
+          "sha256": "0a47e2cc4cc577614a89db1775e0e1f0147f128995bfab3a915116477da8a4ec",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        },
+        {
+          "component_id": "vessel_foot",
+          "file": "models/vessel_foot.stl",
+          "format": "stl",
+          "quantity": 3,
+          "sha256": "68b2fdf949a2ec708e55f888e3e83baaca4b3549836b8688588cf803f9c4af51",
+          "constraints": {
+            "geometry_locked": true,
+            "material": "PETG",
+            "allowed_orientations": [
+              "original"
+            ],
+            "layer_height": 0.2,
+            "supports_allowed": true,
+            "batching_allowed": true
+          },
+          "preferences": {
+            "minimize_purge": true
+          },
+          "status": "held_for_constraint_enforcement"
+        }
+      ],
+      "diagnostics": [
+        {
+          "code": "APPROVAL_REQUIRED",
+          "message": "Explicit manufacturing approval required",
+          "component_id": null,
+          "severity": "info",
+          "geometry_modified": false
+        }
+      ],
+      "product_id": "AIDA",
+      "revision": "D01",
+      "quantity": 64
+    }
+  ]
+}

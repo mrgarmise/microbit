@@ -1,0 +1,170 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 158.92578125,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 105.90152740478516,
+                "Bridge": 87.8768081665039,
+                "Custom": 34.40715408325195,
+                "Gap infill": 185.99119567871094,
+                "Inner wall": 931.6500854492188,
+                "Internal solid infill": 705.3974609375,
+                "Outer wall": 613.1793823242188,
+                "Sparse infill": 286.266357421875,
+                "Top surface": 118.22528839111328,
+                "Travel": 591.5897216796875,
+                "Undefined": 576.3340454101563
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFG02",
+                    "id": 1,
+                    "main_used_g": 27.01535415649414,
+                    "total_used_g": 27.01535415649414
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 3626.0947265625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 11.999995231628418,
+                        "height": 36.0,
+                        "width": 59.0,
+                        "x": 61.63555908203125,
+                        "y": 136.49998474121094,
+                        "z": 0.0
+                    },
+                    "id": 173,
+                    "name": "drive_service_guard.stl",
+                    "triangle_count": 824
+                },
+                {
+                    "bbox": {
+                        "depth": 8.999998092651367,
+                        "height": 37.0,
+                        "width": 9.00000286102295,
+                        "x": 90.4902572631836,
+                        "y": 115.49999237060547,
+                        "z": 0.0
+                    },
+                    "id": 184,
+                    "name": "motor_spacer.stl",
+                    "triangle_count": 404
+                },
+                {
+                    "bbox": {
+                        "depth": 9.000000953674316,
+                        "height": 37.0,
+                        "width": 8.999998092651367,
+                        "x": 111.49024200439453,
+                        "y": 115.49996948242188,
+                        "z": 0.0
+                    },
+                    "id": 195,
+                    "name": "motor_spacer.stl",
+                    "triangle_count": 404
+                },
+                {
+                    "bbox": {
+                        "depth": 31.819805145263672,
+                        "height": 18.0,
+                        "width": 31.81980323791504,
+                        "x": 59.36444854736328,
+                        "y": 87.22886657714844,
+                        "z": 0.0
+                    },
+                    "id": 129,
+                    "name": "rim_clip.stl",
+                    "triangle_count": 36
+                },
+                {
+                    "bbox": {
+                        "depth": 29.999998092651367,
+                        "height": 18.0,
+                        "width": 15.000000953674316,
+                        "x": 105.63555908203125,
+                        "y": 73.49999237060547,
+                        "z": 0.0
+                    },
+                    "id": 140,
+                    "name": "rim_clip.stl",
+                    "triangle_count": 36
+                },
+                {
+                    "bbox": {
+                        "depth": 30.0,
+                        "height": 18.0,
+                        "width": 15.000000953674316,
+                        "x": 105.63555908203125,
+                        "y": 31.500009536743164,
+                        "z": 0.0
+                    },
+                    "id": 151,
+                    "name": "rim_clip.stl",
+                    "triangle_count": 36
+                },
+                {
+                    "bbox": {
+                        "depth": 15.000000953674316,
+                        "height": 18.0,
+                        "width": 30.000001907348633,
+                        "x": 63.63557815551758,
+                        "y": 60.22888946533203,
+                        "z": 0.0
+                    },
+                    "id": 162,
+                    "name": "rim_clip.stl",
+                    "triangle_count": 36
+                }
+            ],
+            "times": {
+                "conflict_check_time": 81,
+                "detect_overhangs_time": 39,
+                "export_gcode_time": 2360,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 196,
+                "infill_generate_time": 410,
+                "infill_time": 698,
+                "ironing_time": 0,
+                "make_perimeters_time": 1236,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 288,
+                "region_split_time": 2,
+                "skirt_brim_time": 0,
+                "slice_layers_time": 130,
+                "sliced_time": 4910,
+                "sliced_time_with_cache": 2360,
+                "support_detect_time": 469,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 1,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 281,
+                "wall_time": 1104,
+                "wipe_tower_time": 15
+            },
+            "total_predication": 3645.2158203125,
+            "triangle_count": 1776,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 20.0,
+    "times": {
+        "export_3mf_time": 181,
+        "export_slicedata_time": 0,
+        "export_time": 182,
+        "import_time": 13,
+        "load_slicedata_time": 0,
+        "prepare_time": 31
+    },
+    "wall_loops": 3
+}

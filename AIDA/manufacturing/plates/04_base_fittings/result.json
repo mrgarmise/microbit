@@ -1,0 +1,183 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 152.63671875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 500.18438720703125,
+                "Bridge": 595.728515625,
+                "Custom": 34.177669525146484,
+                "Gap infill": 52.220829010009766,
+                "Inner wall": 761.0847778320313,
+                "Internal solid infill": 1167.85791015625,
+                "Outer wall": 480.61767578125,
+                "Sparse infill": 1066.418701171875,
+                "Top surface": 347.6789855957031,
+                "Travel": 490.4618225097656,
+                "Undefined": 475.3789367675781
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFG02",
+                    "id": 1,
+                    "main_used_g": 55.849369049072266,
+                    "total_used_g": 55.849369049072266
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 5462.23193359375,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 78.0,
+                        "height": 14.0,
+                        "width": 40.0,
+                        "x": 128.38475036621094,
+                        "y": 91.9999771118164,
+                        "z": 0.0
+                    },
+                    "id": 146,
+                    "name": "vessel_foot.stl",
+                    "triangle_count": 1988
+                },
+                {
+                    "bbox": {
+                        "depth": 78.0,
+                        "height": 14.0,
+                        "width": 39.999996185302734,
+                        "x": 76.38477325439453,
+                        "y": 91.9999771118164,
+                        "z": 0.0
+                    },
+                    "id": 157,
+                    "name": "vessel_foot.stl",
+                    "triangle_count": 1988
+                },
+                {
+                    "bbox": {
+                        "depth": 78.0,
+                        "height": 14.0,
+                        "width": 40.0,
+                        "x": 24.384790420532227,
+                        "y": 91.9999771118164,
+                        "z": 0.0
+                    },
+                    "id": 168,
+                    "name": "vessel_foot.stl",
+                    "triangle_count": 1988
+                },
+                {
+                    "bbox": {
+                        "depth": 40.0,
+                        "height": 14.0,
+                        "width": 78.0,
+                        "x": 90.38475036621094,
+                        "y": 40.0,
+                        "z": 0.0
+                    },
+                    "id": 179,
+                    "name": "rear_vessel_foot.stl",
+                    "triangle_count": 2780
+                },
+                {
+                    "bbox": {
+                        "depth": 36.769554138183594,
+                        "height": 3.0,
+                        "width": 36.769554138183594,
+                        "x": 41.6152229309082,
+                        "y": 43.23044204711914,
+                        "z": 0.0
+                    },
+                    "id": 190,
+                    "name": "foot_joint_strap.stl",
+                    "triangle_count": 796
+                },
+                {
+                    "bbox": {
+                        "depth": 34.0,
+                        "height": 3.0,
+                        "width": 18.0,
+                        "x": 11.615249633789063,
+                        "y": 45.9999885559082,
+                        "z": 0.0
+                    },
+                    "id": 201,
+                    "name": "foot_joint_strap.stl",
+                    "triangle_count": 796
+                },
+                {
+                    "bbox": {
+                        "depth": 18.0,
+                        "height": 3.0,
+                        "width": 34.0,
+                        "x": 11.615249633789063,
+                        "y": 16.000009536743164,
+                        "z": 0.0
+                    },
+                    "id": 212,
+                    "name": "foot_joint_strap.stl",
+                    "triangle_count": 796
+                },
+                {
+                    "bbox": {
+                        "depth": 18.0,
+                        "height": 3.0,
+                        "width": 34.0,
+                        "x": 73.68978881835938,
+                        "y": 10.000020027160645,
+                        "z": 0.0
+                    },
+                    "id": 223,
+                    "name": "foot_joint_strap.stl",
+                    "triangle_count": 796
+                }
+            ],
+            "times": {
+                "conflict_check_time": 174,
+                "detect_overhangs_time": 62,
+                "export_gcode_time": 2118,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 280,
+                "infill_generate_time": 433,
+                "infill_time": 1200,
+                "ironing_time": 0,
+                "make_perimeters_time": 1570,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 3,
+                "prepare_infill_time": 767,
+                "region_split_time": 0,
+                "skirt_brim_time": 1,
+                "slice_layers_time": 234,
+                "sliced_time": 5778,
+                "sliced_time_with_cache": 2119,
+                "support_detect_time": 838,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 4,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 358,
+                "wall_time": 1336,
+                "wipe_tower_time": 11
+            },
+            "total_predication": 5481.29638671875,
+            "triangle_count": 11928,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 20.0,
+    "times": {
+        "export_3mf_time": 205,
+        "export_slicedata_time": 0,
+        "export_time": 207,
+        "import_time": 30,
+        "load_slicedata_time": 0,
+        "prepare_time": 48
+    },
+    "wall_loops": 3
+}

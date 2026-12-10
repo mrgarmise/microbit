@@ -1,0 +1,30 @@
+# D01 bill of materials
+
+Local evidence confirms the installed A1 mini system profile and Charlie design files. The request identifies an existing edge-connector breakout. Its make, connector orientation, pin routing and dimensions are unknown. The actual micro:bit revision and actuator inventory are unconfirmed. The items below are candidates for review.
+
+| Qty | Item | D01 specification and fit requirement |
+|---:|---|---|
+| 1 | micro:bit V2 | Board outline 51.6 × 42 mm, maximum overall depth 11.65 mm. Native 5×5 red matrix faces forward. Measure populated board clearances, connector transition and LED-center datum. [Micro:bit assembly drawing](https://tech.microbit.org/hardware/assets/Microbit_V2_Assembly.pdf) |
+| 1 | Owner edge connector breakout | Trial envelope 70 × 56 × 17 mm with adjustable tray; reserve room behind matrix. Confirm whether direct engagement is possible. If the connector geometry requires separation, use a passive short keyed extender and revise captive mounting. |
+| 3 | TowerPro SG90 analog candidate | 23 × 12.2 × 29 mm published outline, 9 g, 1.8 kgf·cm stall at 4.8 V. Use original horns and screws. Measure spline reach, tab spacing, neutral and current by lot. Alternative servo requires analogous footprint, spline and supply validation. [TowerPro SG90](https://towerpro.com.tw/product/sg90-analog/) |
+| 1 | StepperOnline 17HS15-1504S | 42 × 42 × 39 mm NEMA 17, 1.8° bipolar, 1.5 A/phase rating, 0.42 N·m nominal holding at rated current, typical 5 mm shaft. Verify 31 mm pattern, 22 mm pilot, shaft extension, flat and dynamic torque at the intended current. [StepperOnline motor](https://www.omc-stepperonline.com/nema-17-bipolar-42ncm-59-49oz-in-1-5a-42x42x39mm-4-wires-w-1m-cable-connector-17hs15-1504s) |
+| 1 | Pololu A4988 carrier #1182 | Bipolar chopper, 8–35 V VMOT, logic referenced to 3.3 V. Start validation at 0.9 A maximum phase limit. Other carriers need a fresh Rsense and cooling audit. [Pololu A4988](https://www.pololu.com/product/1182) |
+| 3 | Omron EE-SX1106 slot interrupters | Verify lead ends, through-hole bracket/stripboard and slot orientation. Body 6.4 × 4.2 × 5.4 mm, nominal 3.0 mm slot. The installation requires a measured common board and shim inside the guard. [Omron datasheet](https://components.omron.com/us-en/sites/components.omron.com.us/files/datasheet_pdf/E528-E1.pdf) |
+| 1 | 12 V DC 5 A external supply | Regulated, enclosed listed SELV unit and strain-relieved keyed connector, sized per power report. No mains conductors in the puppet. |
+| 1 | 5 V DC 5 A buck stage | Regulated synchronous module, input rated for 12 V, ≥5 A rated with documented cooling. Output verified at 4.8–5.0 V under servo pulse load. |
+| 1 each | Servo signal buffer and gate transistor | SN74AHCT125 at 5 V and 2N3904 for all active-low OE pins. Three outputs only. Add 10 kΩ enable pull-up, 10 kΩ base pulldown, 4.7 kΩ base resistor, 3 × 47 kΩ PWM input pulldowns and 100 nF local bypass. |
+| 1 set | Optical and power passives | 3 × 220 Ω IR LED resistors, 3 × 10 kΩ collector pull-ups, 100 µF/35 V near VMOT, 1000 µF/10 V near servos, 100 nF local bypass per logic IC, 5 A input and 4 A servo branch fusing selected to actual harness rating, DC-rated ≥5 A master disconnect. |
+| 1 | Data cable | Keyed micro-USB data cable with right-angle option. Check shroud height and routing to host. |
+| 1 | Clear PMMA cover | Target 300 OD × 294 ID × 207 mm tube plus matching 300 × 3 mm lid disk. Order by measured ID/OD, straightness and tolerance. Suggested 290–300 mm ID with newly sized clips. Use a non-sealing silicone edging/pad. Confirm supplier availability and final dimensions before fabrication. |
+| 1 | Mast tube | Nominal 40 mm OD × 34 mm ID × 102 mm aluminum. Bearing fit needs selected tube finish or ground sleeve and verified shoulder retention. Printed clamps incorporate radial screw locations. |
+| 2 | Main bearings | 6808-2RS, 40 × 52 × 7 mm. Confirm bore/OD and shoulder faces. Use shim or revise bore after measuring; adhesive-only retention requires engineering review. |
+| 2 | Mast axial collars | 40 mm bore, lower thickness 5 mm and upper 3 mm target. Custom split collars or spacer/snap-ring stack may be required, especially the 3 mm upper station. Verify ID and axial stack. |
+| 8 | Slide rods | Ground stainless 6 mm × 82 mm, deburred; groove for retention screw if required. |
+| 4 | Cam rollers | MR103 bearing, 3 × 10 × 4 mm. Bolt clamp bears on inner race through 3 mm ID small-OD spacers. Approximate stack from Z75.55 to Z95.5, confirm before ordering. |
+| 2 | Yaw lower pivots | 3 mm steel dowels, approximately 10 mm, with retained support at cradle and a slip fit in each globe. |
+| 2 | Pitch pivots | 3 mm shoulder screws or hardened dowel shafts, approx. 16 mm right / 24 mm left plus retainers, brass/PTFE thrust washer. Left pivots couple to 11 mm crank. |
+| 1 | Pitch rod linkage | Two M2 miniature ball joints and M2 threaded shank, 27 mm nominal ball centers; trim after validating servo lever radius. |
+| 1 set | Fasteners and isolating feet | 48 × M3×10, 28 × M3×16, 8 × M3×25, 4 × M3×40, 28 × M3 captive/locknuts, 32 stainless washers, 8 × M3 heat-set inserts or locally captive nuts, 4 × M3 shoulder shaft assemblies for followers, 14 × M2.5×6 retention for collar/rod/hub as applicable, 8 × M2×6 servo/horn fixings, 1 × M3 pinion grub, 4 × 20 × 3 mm rubber feet. This is a provisional stock allowance. Validate grip lengths, boss thickness and operator access during fit-up. |
+| 1 set | Wire and finish | AWG 18 input, AWG 20 servo common, AWG 22 actuator branches, AWG 26–28 signal/flex, captive strain relief, ferrules/headers, optical-grade translucent 24 × 22 × 0.5–1 mm mouth diffuser optional, paint for iris/pupil and plate letters. Keep paints off bearing fits and sliding surfaces. |
+
+Printable part quantities, materials and envelopes are in [parts.json](../design/parts.json). Masks, globes and index flags use PLA for detail. Structural guides and cam use PETG for toughness. The same color can be used for all stage pieces. Paint and small surface details are secondary to the silhouette and relief.

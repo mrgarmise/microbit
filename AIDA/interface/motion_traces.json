@@ -1,0 +1,2802 @@
+{
+  "schema_version": "1.0.0",
+  "timing_mode": "simulated",
+  "traces": [
+    {
+      "source": 0,
+      "target": 0,
+      "verified_sequence": [],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "READY",
+          "stage": 0,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 0,
+      "target": 1,
+      "verified_sequence": [
+        1
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 4.05,
+          "state": "READY",
+          "stage": 1,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 0,
+      "target": 2,
+      "verified_sequence": [
+        1,
+        2
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 7.65,
+          "state": "READY",
+          "stage": 2,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 0,
+      "target": 3,
+      "verified_sequence": [
+        1,
+        2,
+        3
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.77,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.05,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.89,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 9.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.01,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 10.85,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 11.13,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 11.25,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 11.25,
+          "state": "READY",
+          "stage": 3,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "target": 0,
+      "verified_sequence": [
+        2,
+        3,
+        0
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.77,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.05,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.89,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 9.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.01,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 10.85,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 11.13,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 11.25,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 11.25,
+          "state": "READY",
+          "stage": 0,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "target": 1,
+      "verified_sequence": [],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "READY",
+          "stage": 1,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "target": 2,
+      "verified_sequence": [
+        2
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 4.05,
+          "state": "READY",
+          "stage": 2,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 1,
+      "target": 3,
+      "verified_sequence": [
+        2,
+        3
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 7.65,
+          "state": "READY",
+          "stage": 3,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "target": 0,
+      "verified_sequence": [
+        3,
+        0
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 7.65,
+          "state": "READY",
+          "stage": 0,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "target": 1,
+      "verified_sequence": [
+        3,
+        0,
+        1
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.77,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.05,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.89,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 9.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.01,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 10.85,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 11.13,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 11.25,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 11.25,
+          "state": "READY",
+          "stage": 1,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "target": 2,
+      "verified_sequence": [],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "READY",
+          "stage": 2,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 2,
+      "target": 3,
+      "verified_sequence": [
+        3
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 2
+        },
+        {
+          "t_s": 4.05,
+          "state": "READY",
+          "stage": 3,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 3,
+      "target": 0,
+      "verified_sequence": [
+        0
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 4.05,
+          "state": "READY",
+          "stage": 0,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 3,
+      "target": 1,
+      "verified_sequence": [
+        0,
+        1
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 7.65,
+          "state": "READY",
+          "stage": 1,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 3,
+      "target": 2,
+      "verified_sequence": [
+        0,
+        1,
+        2
+      ],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "TRANSITIONING",
+          "phase": "park",
+          "mouth": 0,
+          "eyes": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "t_s": 0.45,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.57,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 0.85,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 1.69,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 2.81,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 3.25,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 3.65,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 3.93,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 1,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 0
+        },
+        {
+          "t_s": 4.05,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.17,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.45,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 4.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.29,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 5.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.41,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 6.85,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 7.25,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 7.53,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 2,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 1
+        },
+        {
+          "t_s": 7.65,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 0,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 7.77,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 3,
+          "departing_mm": 0.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.05,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 10,
+          "departing_mm": 1.454,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 20,
+          "departing_mm": 11.302,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 8.89,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 31,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 9.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 45,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.01,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 59,
+          "departing_mm": 16.0,
+          "arriving_mm": 16.0,
+          "gray": null
+        },
+        {
+          "t_s": 10.45,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 70,
+          "departing_mm": 16.0,
+          "arriving_mm": 11.302,
+          "gray": null
+        },
+        {
+          "t_s": 10.85,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 80,
+          "departing_mm": 16.0,
+          "arriving_mm": 1.454,
+          "gray": null
+        },
+        {
+          "t_s": 11.13,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 87,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": null
+        },
+        {
+          "t_s": 11.25,
+          "state": "TRANSITIONING",
+          "step": 3,
+          "angle_deg": 90,
+          "departing_mm": 16.0,
+          "arriving_mm": 0.0,
+          "gray": 3
+        },
+        {
+          "t_s": 11.25,
+          "state": "READY",
+          "stage": 2,
+          "event": "done"
+        }
+      ]
+    },
+    {
+      "source": 3,
+      "target": 3,
+      "verified_sequence": [],
+      "events": [
+        {
+          "t_s": 0,
+          "state": "READY",
+          "stage": 3,
+          "event": "done"
+        }
+      ]
+    }
+  ],
+  "safety_examples": [
+    {
+      "event": "reset",
+      "state": "UNHOMED",
+      "stage": null,
+      "armed": false
+    },
+    {
+      "event": "home_valid_gray_00",
+      "states": [
+        "UNHOMED",
+        "HOMING",
+        "READY"
+      ],
+      "stage": 0
+    },
+    {
+      "event": "wrong_index",
+      "states": [
+        "TRANSITIONING",
+        "FAULT"
+      ],
+      "stage": null,
+      "armed": false
+    },
+    {
+      "event": "stop",
+      "states": [
+        "TRANSITIONING",
+        "STOPPED"
+      ],
+      "stage": null,
+      "armed": false
+    },
+    {
+      "event": "reset_fault",
+      "states": [
+        "FAULT",
+        "UNHOMED"
+      ],
+      "stage": null,
+      "armed": false
+    }
+  ]
+}

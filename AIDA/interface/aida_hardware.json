@@ -1,0 +1,15 @@
+{
+  "schema_version": "1.0.0",
+  "hardware_revision": "D01",
+  "status": "provisional_digital_prototype",
+  "controller": {"model": "BBC micro:bit V2", "breakout": null, "runtime_candidate": "MakeCode/CODAL", "device_pwm_test": "not_run"},
+  "transport": {"mode": "USB CDC", "encoding": "UTF-8 NDJSON", "baud": 115200, "max_request_bytes": 512, "ack_timeout_ms": 250, "request_id_scope": "connection epoch"},
+  "pins": {"left_yaw":"P0","right_yaw":"P1","common_pitch":"P2","step":"P8","direction":"P12","stepper_enable_active_low":"P15","gray_b0":"P13","gray_b1":"P14","index_strobe":"P16","servo_arm_active_high":"P9"},
+  "eyes": {"order":["left_yaw","right_yaw","common_pitch"],"range":[-1,1],"positive_yaw":"audience right","positive_pitch":"up","digital_limits_deg":[35,35,22],"device_calibrated_pulse_limits_us":null,"park":[0,0,0],"park_wait_s":0.45},
+  "mouth": {"device":"native red 5x5 LED matrix","layout":"row-major audience view, top-left first","brightness":[0,255],"park_brightness":0},
+  "audio": {"strategy":"Charlie host playback","onboard_speaker_enabled":false},
+  "index": {"direction":"forward_only","axis_view":"counterclockwise looking down from above","degrees_per_stage":90,"stroke_mm":16,"dwell_deg_each_side":3,"ramp_deg":28,"motor_steps_per_rev":200,"microsteps":8,"gear_teeth":[18,84],"nominal_microsteps_per_index":1866.6666667,"home_stage":0,"home_method":"forward edge pair, Gray 00, then capture calibrated center of next pass","half_width_strobe_deg_nominal":0.86,"stage_time_sim_s":3.6,"home_timeout_s":40,"step_timeout_s":6,"stages":[{"id":0,"angle_deg":0,"gray":0,"name":"Factory Fresh"},{"id":1,"angle_deg":90,"gray":1,"name":"Overworked"},{"id":2,"angle_deg":180,"gray":3,"name":"Disillusioned"},{"id":3,"angle_deg":270,"gray":2,"name":"Warranty Expired"}]},
+  "states":["UNHOMED","HOMING","READY","TRANSITIONING","FAULT","STOPPED"],
+  "commands":["GET_STATUS","GET_CAPABILITIES","HOME","SET_EYES","SET_MOUTH","SELECT_STAGE","STOP","RESET_FAULT"],
+  "safe":{"boot":"disabled and UNHOMED","fault":"stepper and servo signal gates disabled, LED matrix blank, stage null","stop":"cease pulses then disable drives and blank matrix; stage null","automatic_motion":false,"seat_evidence":"stable expected Gray and index strobe at calibrated offset; per-carrier radial position remains inferred"}
+}

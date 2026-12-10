@@ -1,0 +1,50 @@
+/home/themintalex/Projects/PRINTING/AIDA/design/preview_blender.py:28: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+CAD placement complete
+Animation keyed
+Traceback (most recent call last):
+  File "/home/themintalex/Projects/PRINTING/AIDA/design/preview_blender.py", line 207, in <module>
+    assert o.scale==(1.0,1.0,1.0),o.name
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Stationary_datum
+
+Error: script failed, file: 'design/preview_blender.py', exiting.
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:32:04)
+Timer 'STL Import' took 23.54 ms
+Timer 'STL Import' took 13.04 ms
+Timer 'STL Import' took 14.30 ms
+Timer 'STL Import' took 15.51 ms
+Timer 'STL Import' took 33.03 ms
+Timer 'STL Import' took 25.61 ms
+Timer 'STL Import' took 15.58 ms
+Timer 'STL Import' took 18.57 ms
+Timer 'STL Import' took 3.13 ms
+Timer 'STL Import' took 0.80 ms
+Timer 'STL Import' took 1.76 ms
+Timer 'STL Import' took 0.84 ms
+Timer 'STL Import' took 2.71 ms
+Timer 'STL Import' took 22.12 ms
+Timer 'STL Import' took 15.79 ms
+Timer 'STL Import' took 5.84 ms
+Timer 'STL Import' took 0.96 ms
+Timer 'STL Import' took 1.21 ms
+Timer 'STL Import' took 1.39 ms
+Timer 'STL Import' took 18.91 ms
+Timer 'STL Import' took 2.94 ms
+Timer 'STL Import' took 1.65 ms
+Timer 'STL Import' took 3.28 ms
+Timer 'STL Import' took 1.45 ms
+Timer 'STL Import' took 6.39 ms
+Timer 'STL Import' took 23.60 ms
+Timer 'STL Import' took 21.71 ms
+Timer 'STL Import' took 12.40 ms
+Timer 'STL Import' took 12.32 ms
+Timer 'STL Import' took 2.26 ms
+Timer 'STL Import' took 2.33 ms
+Timer 'STL Import' took 1.41 ms
+Timer 'STL Import' took 13.17 ms
+Timer 'STL Import' took 1.16 ms
+Timer 'STL Import' took 15.03 ms
+Timer 'STL Import' took 1.90 ms
+Timer 'STL Import' took 19.79 ms
+pa_write() failed while trying to wake up the mainloop: Operation not permitted

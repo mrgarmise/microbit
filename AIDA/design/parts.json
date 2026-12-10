@@ -1,0 +1,876 @@
+{
+  "base_deck": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 144321.705435488,
+    "plate_dimensions_mm": [
+      158.0,
+      158.0,
+      6.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -79.0,
+        -79.0,
+        0.0
+      ],
+      [
+        79.0,
+        79.0,
+        6.0
+      ]
+    ]
+  },
+  "vessel_foot": {
+    "quantity": 3,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 20334.637194071067,
+    "plate_dimensions_mm": [
+      40.0,
+      78.0,
+      14.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -20.0,
+        79.0,
+        0.0
+      ],
+      [
+        20.0,
+        157.0,
+        14.0
+      ]
+    ]
+  },
+  "rim_clip": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 3602.000000000004,
+    "plate_dimensions_mm": [
+      30.0,
+      15.0,
+      18.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -15.0,
+        140.5,
+        203.0
+      ],
+      [
+        15.0,
+        155.5,
+        221.0
+      ]
+    ]
+  },
+  "mast_socket": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 14854.651616854813,
+    "plate_dimensions_mm": [
+      58.0000002,
+      58.00000021167001,
+      10.0000002
+    ],
+    "assembly_bounds_mm": [
+      [
+        -29.0000001,
+        -29.0000001,
+        5.9999999
+      ],
+      [
+        29.0000001,
+        29.000000111670015,
+        16.0000001
+      ]
+    ]
+  },
+  "stepper_plate": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 11978.270662597484,
+    "plate_dimensions_mm": [
+      54.0,
+      53.0,
+      5.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -27.0,
+        -90.47,
+        43.0
+      ],
+      [
+        27.0,
+        -37.47,
+        48.0
+      ]
+    ]
+  },
+  "motor_spacer": {
+    "quantity": 2,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 2661.0694975516435,
+    "plate_dimensions_mm": [
+      9.0,
+      9.0,
+      37.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -4.5,
+        26.5,
+        6.0
+      ],
+      [
+        4.5,
+        35.5,
+        43.0
+      ]
+    ]
+  },
+  "drive_service_guard": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 8422.070517811766,
+    "plate_dimensions_mm": [
+      59.0,
+      12.0,
+      36.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -29.5,
+        -93.0,
+        6.0
+      ],
+      [
+        29.5,
+        -81.0,
+        42.0
+      ]
+    ]
+  },
+  "nameplate_blank": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#b79452",
+    "volume_mm3": 6669.828168823848,
+    "plate_dimensions_mm": [
+      118.0000002,
+      18.0000001,
+      12.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -59.0000001,
+        137.0,
+        13.0
+      ],
+      [
+        59.0000001,
+        149.0,
+        31.0000001
+      ]
+    ]
+  },
+  "gear_84t": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 45439.40359732736,
+    "plate_dimensions_mm": [
+      107.49673921138023,
+      107.49673921138023,
+      8.000000000000924
+    ],
+    "assembly_bounds_mm": [
+      [
+        -53.748369605690115,
+        -53.748369605690115,
+        48.999999999999076
+      ],
+      [
+        53.748369605690115,
+        53.748369605690115,
+        57.0
+      ]
+    ]
+  },
+  "gear_18t": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 3915.7375136849464,
+    "plate_dimensions_mm": [
+      24.99090688882624,
+      24.72831596747431,
+      14.00000020000007
+    ],
+    "assembly_bounds_mm": [
+      [
+        -12.49545344441312,
+        -12.364157983737154,
+        48.99999989999993
+      ],
+      [
+        12.49545344441312,
+        12.364157983737153,
+        63.0000001
+      ]
+    ]
+  },
+  "rotor_bearing_hub": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 27608.99168216761,
+    "plate_dimensions_mm": [
+      76.0,
+      76.0,
+      23.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -38.0,
+        -38.0,
+        42.0
+      ],
+      [
+        38.0,
+        38.0,
+        65.0
+      ]
+    ]
+  },
+  "rotor_spoke": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 26421.196744187928,
+    "plate_dimensions_mm": [
+      35.0,
+      99.02284657627014,
+      30.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -17.5,
+        25.97715342372986,
+        61.0
+      ],
+      [
+        17.5,
+        125.0,
+        91.0
+      ]
+    ]
+  },
+  "dual_rod_bridge": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 19768.407197406308,
+    "plate_dimensions_mm": [
+      47.0,
+      81.0000002,
+      15.0000001
+    ],
+    "assembly_bounds_mm": [
+      [
+        -23.5,
+        44.4999999,
+        91.0
+      ],
+      [
+        23.5,
+        125.5000001,
+        106.0000001
+      ]
+    ]
+  },
+  "radial_carriage": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 21292.789003017468,
+    "plate_dimensions_mm": [
+      44.0,
+      59.5,
+      14.5
+    ],
+    "assembly_bounds_mm": [
+      [
+        -22.0,
+        54.5,
+        95.5
+      ],
+      [
+        22.0,
+        114.0,
+        110.0
+      ]
+    ]
+  },
+  "closed_track_cam": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 177586.99171892257,
+    "plate_dimensions_mm": [
+      170.0,
+      170.0,
+      10.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -85.0,
+        -85.0,
+        72.0
+      ],
+      [
+        85.0,
+        85.0,
+        82.0
+      ]
+    ]
+  },
+  "cam_mast_clamp": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 10910.037241201322,
+    "plate_dimensions_mm": [
+      72.0000002,
+      72.0000002,
+      4.000000200000001
+    ],
+    "assembly_bounds_mm": [
+      [
+        -36.0000001,
+        -36.0000001,
+        67.9999999
+      ],
+      [
+        36.0000001,
+        36.0000001,
+        72.0000001
+      ]
+    ]
+  },
+  "code_flag_0": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#312924",
+    "volume_mm3": 2764.966377849005,
+    "plate_dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -13.0,
+        100.5,
+        53.0
+      ],
+      [
+        13.0,
+        127.5,
+        61.0
+      ]
+    ]
+  },
+  "code_flag_1": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#312924",
+    "volume_mm3": 2794.566377849004,
+    "plate_dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -13.0,
+        100.5,
+        53.0
+      ],
+      [
+        13.0,
+        127.5,
+        61.0
+      ]
+    ]
+  },
+  "code_flag_2": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#312924",
+    "volume_mm3": 2824.166377849004,
+    "plate_dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -13.0,
+        100.5,
+        53.0
+      ],
+      [
+        13.0,
+        127.5,
+        61.0
+      ]
+    ]
+  },
+  "code_flag_3": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#312924",
+    "volume_mm3": 2794.5663778490043,
+    "plate_dimensions_mm": [
+      26.0,
+      27.0,
+      8.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -13.0,
+        100.5,
+        53.0
+      ],
+      [
+        13.0,
+        127.5,
+        61.0
+      ]
+    ]
+  },
+  "index_sensor_stand": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 9906.880560024072,
+    "plate_dimensions_mm": [
+      26.0,
+      32.0,
+      43.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -13.0,
+        100.5,
+        6.0
+      ],
+      [
+        13.0,
+        132.5,
+        49.0
+      ]
+    ]
+  },
+  "mask_1": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#eee0bd",
+    "volume_mm3": 19975.36708046018,
+    "plate_dimensions_mm": [
+      90.0,
+      89.00000000000001,
+      11.000000000000032
+    ],
+    "assembly_bounds_mm": [
+      [
+        -45.0,
+        105.0,
+        110.0
+      ],
+      [
+        45.0,
+        116.00000000000003,
+        199.0
+      ]
+    ]
+  },
+  "mask_2": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#d7ba90",
+    "volume_mm3": 20209.237187039627,
+    "plate_dimensions_mm": [
+      90.0,
+      89.00000000000001,
+      11.000000000000032
+    ],
+    "assembly_bounds_mm": [
+      [
+        -45.0,
+        105.0,
+        110.0
+      ],
+      [
+        45.0,
+        116.00000000000003,
+        199.0
+      ]
+    ]
+  },
+  "mask_3": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#b6bca7",
+    "volume_mm3": 19852.517960984387,
+    "plate_dimensions_mm": [
+      90.0,
+      89.00000000000001,
+      11.000000000000032
+    ],
+    "assembly_bounds_mm": [
+      [
+        -45.0,
+        105.0,
+        110.0
+      ],
+      [
+        45.0,
+        116.00000000000003,
+        199.0
+      ]
+    ]
+  },
+  "mask_4": {
+    "quantity": 1,
+    "material": "PLA",
+    "color": "#a88965",
+    "volume_mm3": 19633.61600832176,
+    "plate_dimensions_mm": [
+      90.0,
+      89.00000000000001,
+      11.000000000000032
+    ],
+    "assembly_bounds_mm": [
+      [
+        -45.0,
+        105.0,
+        110.0
+      ],
+      [
+        45.0,
+        116.00000000000003,
+        199.0
+      ]
+    ]
+  },
+  "fixed_core_bridge": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 33959.97968999027,
+    "plate_dimensions_mm": [
+      118.0,
+      102.0,
+      10.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -59.0,
+        -23.0,
+        106.0
+      ],
+      [
+        59.0,
+        79.0,
+        116.0
+      ]
+    ]
+  },
+  "pitch_pivot_stand": {
+    "quantity": 2,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 13908.237745316623,
+    "plate_dimensions_mm": [
+      18.0,
+      28.0,
+      44.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        43.0,
+        52.0,
+        115.0
+      ],
+      [
+        61.0,
+        80.0,
+        159.0
+      ]
+    ]
+  },
+  "pitch_servo_tab": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 5845.666742155672,
+    "plate_dimensions_mm": [
+      50.0,
+      26.00000000000034,
+      15.000000000000007
+    ],
+    "assembly_bounds_mm": [
+      [
+        -61.5,
+        35.0,
+        116.0
+      ],
+      [
+        -46.5,
+        61.00000000000034,
+        166.0
+      ]
+    ]
+  },
+  "pitch_crank": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 652.9159119739608,
+    "plate_dimensions_mm": [
+      21.4,
+      11.6,
+      4.000000200000002
+    ],
+    "assembly_bounds_mm": [
+      [
+        -63.0000001,
+        63.2,
+        141.4
+      ],
+      [
+        -58.9999999,
+        74.8,
+        162.8
+      ]
+    ]
+  },
+  "pitch_cradle": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 16325.075443363688,
+    "plate_dimensions_mm": [
+      89.0,
+      21.0,
+      46.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -44.5,
+        56.0,
+        134.0
+      ],
+      [
+        44.5,
+        77.0,
+        180.0
+      ]
+    ]
+  },
+  "globe_half": {
+    "quantity": 4,
+    "material": "PLA",
+    "color": "#f4e8cb",
+    "volume_mm3": 3336.414551669835,
+    "plate_dimensions_mm": [
+      32.0,
+      32.0,
+      15.92278556032216
+    ],
+    "assembly_bounds_mm": [
+      [
+        -16.0,
+        -16.0,
+        -1.5410265801602505e-14
+      ],
+      [
+        16.0,
+        16.0,
+        15.922785560322144
+      ]
+    ]
+  },
+  "globe_horn_adapter": {
+    "quantity": 2,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 477.65770085912,
+    "plate_dimensions_mm": [
+      14.0,
+      17.5,
+      6.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -7.0,
+        -10.5,
+        -3.0
+      ],
+      [
+        7.0,
+        7.0,
+        3.0
+      ]
+    ]
+  },
+  "mouth_board_saddle": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 10971.969378619135,
+    "plate_dimensions_mm": [
+      65.0,
+      29.0,
+      40.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -32.5,
+        68.0,
+        110.0
+      ],
+      [
+        32.5,
+        97.0,
+        150.0
+      ]
+    ]
+  },
+  "breakout_tray": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 9782.584845658088,
+    "plate_dimensions_mm": [
+      71.0,
+      55.0,
+      3.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -35.5,
+        -2.5,
+        116.0
+      ],
+      [
+        35.5,
+        52.5,
+        119.0
+      ]
+    ]
+  },
+  "driver_wire_tray": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 3951.9396081175955,
+    "plate_dimensions_mm": [
+      38.0000001,
+      45.0,
+      7.000000200000001
+    ],
+    "assembly_bounds_mm": [
+      [
+        34.9999999,
+        -56.5,
+        5.9999999
+      ],
+      [
+        73.0,
+        -11.5,
+        13.0000001
+      ]
+    ]
+  },
+  "foot_joint_strap": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 1781.5247833867527,
+    "plate_dimensions_mm": [
+      18.0,
+      34.0,
+      3.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -9.0,
+        60.0,
+        6.0
+      ],
+      [
+        9.0,
+        94.0,
+        9.0
+      ]
+    ]
+  },
+  "vented_floor_sector": {
+    "quantity": 4,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 42631.53307184525,
+    "plate_dimensions_mm": [
+      131.0,
+      131.0,
+      8.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        16.0,
+        16.0,
+        0.0
+      ],
+      [
+        147.0,
+        147.0,
+        8.0
+      ]
+    ]
+  },
+  "rear_vessel_foot": {
+    "quantity": 1,
+    "material": "PETG",
+    "color": "#553d2d",
+    "volume_mm3": 19421.502947738387,
+    "plate_dimensions_mm": [
+      40.0,
+      78.0,
+      14.0
+    ],
+    "assembly_bounds_mm": [
+      [
+        -20.0,
+        79.0,
+        0.0
+      ],
+      [
+        20.0,
+        157.0,
+        14.0
+      ]
+    ]
+  }
+}
